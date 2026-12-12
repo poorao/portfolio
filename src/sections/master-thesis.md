@@ -1,5 +1,6 @@
+My Master’s by Research at IIIT Bangalore focused on making asynchronous interview systems more interactive and studying how communication skills could be assessed in different interview settings.
 
-Work towards adding automated elements to asynchronous interview systems by solving the problems of interview follow-up question generation and automatic assessment of candidates using various Machine Learning techniques like text generation, text classification and transfer learning techniques for NLP.
+- **Follow-up question generation.** I developed models that generate follow-up questions from an interview prompt and a candidate’s response, and implemented this interaction in a virtual interviewer. [Journal paper](https://doi.org/10.9781/ijimai.2021.02.010) · [Demo](https://www.youtube.com/watch?v=gdPxdi82nV0).
+- **Communication skill assessment.** I used supervised machine learning to compare how communication ratings could be predicted across interview settings. [ICMI paper](https://doi.org/10.1145/3136755.3136756).
 
-*   **Automatic Follow-up Question Generation** – enable a virtual interviewer to generate a follow-up question given a predetermined question and a candidate response using LSTM-based and Transformer models. ([View demo](https://www.youtube.com/watch?v=gdPxdi82nV0))
-*   **Automatic Assessment of Communication Skill** – Supervised predictive models to assess the written communication skill scores of interview candidates in various non-conventional interview settings. (View [thesis](https://ms-by-research-thesis.s3.amazonaws.com/thesis.pdf) and [defense slides](https://ms-by-research-thesis.s3.amazonaws.com/ThesisDefence_release.pdf))
+[Master’s thesis PDF](https://ms-by-research-thesis.s3.amazonaws.com/thesis.pdf) · [Defense slides](https://ms-by-research-thesis.s3.amazonaws.com/ThesisDefence_release.pdf) · [Earlier research](/research/#automated-interview-assessment)

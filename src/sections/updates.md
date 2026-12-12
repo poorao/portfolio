@@ -1,4 +1,8 @@
-
+- **November 2026** · Received the [HEC Lausanne Faculty Prize](https://wp.unil.ch/persuasivelab/2026/10/dr-pooja-rao-receives-the-hec-lausanne-faculty-prize-2026/) for my doctoral thesis.
+- **June 2026** · Published [Robotic Answers](https://doi.org/10.1145/3805689.3812234) at ACM FAccT.
+- **January–July 2026** · Postdoctoral researcher at IIIT Bangalore, working on conversational AI for social benefits.
+- **December 2025** · Completed my [PhD at the University of Lausanne](/phd-thesis/).
+- **2025** · Published [Invisible Filters](https://doi.org/10.1609/aies.v8i3.36703) and the [AI Model Risk Catalog](https://doi.org/10.1609/aies.v8i3.36702) at AAAI/ACM AIES, and [ResumeGenAI](https://doi.org/10.1145/3719160.3737622) at ACM CUI.
 - **04/2025:** Presented our CHI '25 paper "RiskRAG: A Data-Driven Solution for Improved AI Model Risk Reporting" at Yokohama, Japan.
 - **03/2025:** Received the SIGCHI Gary Marsden Travel award to travel to Yokohama, Japan for CHI 2025.
 - **01/2025:** My work at Nokia Bell Labs got accepted to CHI 2025!
