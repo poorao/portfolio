@@ -56,7 +56,7 @@ My master's research on follow-up question generation and multimodal interview a
               <path d="M 1.5 1.5 L 8.5 5 L 1.5 8.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </marker>
           </defs>
-          <g class="landscape-rings">
+          <g class="landscape-rings" fill="none">
             <circle cx="400" cy="215" r="70"/>
             <circle cx="400" cy="215" r="132"/>
             <circle cx="400" cy="215" r="194"/>
