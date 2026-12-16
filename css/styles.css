@@ -2127,23 +2127,94 @@ figcaption {
   margin-top: 0.15rem;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
   .pooja-about .landscape-map {
     aspect-ratio: auto;
-    min-height: 23rem;
+    min-height: 24.5rem;
   }
 
-  .pooja-about .landscape-node {
-    padding: 0.36rem 0.52rem;
-    gap: 0.35rem;
+  .pooja-about .landscape-rings {
+    display: none;
   }
 
-  .pooja-about .landscape-study-title {
-    white-space: normal;
+  .pooja-about .landscape-zones {
+    top: 0.55rem;
+    left: 0.6rem;
+    right: 0.6rem;
+  }
+
+  .pooja-about .landscape-zone-label {
+    font-size: 11px;
+    line-height: 1.22;
+    max-width: 6.2rem;
+  }
+
+  .pooja-about .landscape-axis-y-top {
+    top: 0.55rem;
+  }
+
+  .pooja-about .landscape-axis-y-bottom {
+    bottom: 0.55rem;
+  }
+
+  .pooja-about .landscape-axis-pill {
+    font-size: 12px;
   }
 
   .pooja-about .landscape-axis-desc {
     display: none;
+  }
+
+  .pooja-about .landscape-node {
+    padding: 0.28rem 0.45rem;
+    gap: 0;
+    border-radius: 7px;
+  }
+
+  .pooja-about .landscape-node-icon,
+  .pooja-about .landscape-node-tag {
+    display: none;
+  }
+
+  .pooja-about .landscape-study-title {
+    font-size: 12px;
+    line-height: 1.22;
+    white-space: nowrap;
+  }
+
+  .pooja-about .landscape-venue {
+    font-size: 10.5px;
+  }
+
+  .pooja-about .landscape-interviewapp {
+    left: 18%;
+    top: 31.5%;
+  }
+
+  .pooja-about .landscape-invisible-filters {
+    left: 50%;
+    top: 19%;
+  }
+
+  .pooja-about .landscape-robotic-answers {
+    left: 50%;
+    top: 43.5%;
+  }
+
+  .pooja-about .landscape-ai-model-risk-catalog {
+    left: 81%;
+    top: 69%;
+    max-width: 6.4rem;
+  }
+
+  .pooja-about .landscape-ai-model-risk-catalog .landscape-study-title {
+    white-space: normal;
+    text-align: left;
+  }
+
+  .pooja-about .landscape-riskrag {
+    left: 50%;
+    top: 78%;
   }
 
   .pooja-about .landscape-inspector-body {
@@ -2156,7 +2227,8 @@ figcaption {
   }
 
   .pooja-about .landscape-inspector-thumb img {
-    height: 9.5rem;
+    height: auto;
+    max-height: 11rem;
   }
 }
 

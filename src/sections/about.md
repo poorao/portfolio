@@ -5,7 +5,7 @@ I’m a human–computer interaction researcher working on <strong>human–AI in
 
 
 <p>I completed my PhD at the <a href="https://www.unil.ch/" target="_blank" rel="noopener noreferrer">University of Lausanne</a>, co-supervised by <a href="https://people.unil.ch/maurocherubini/" target="_blank" rel="noopener noreferrer">Prof. Mauro Cherubini</a> and <a href="https://www.iiitb.ac.in/faculty/dinesh-babu-jayagopi" target="_blank" rel="noopener noreferrer">Prof. Dinesh Babu Jayagopi</a>. My doctoral <a href="https://iris.unil.ch/entities/publication/d99651f9-3551-41e4-99e0-563db36ab034" target="_blank" rel="noopener noreferrer">thesis</a> received the <a href="https://wp.unil.ch/persuasivelab/2026/10/dr-pooja-rao-receives-the-hec-lausanne-faculty-prize-2026/" target="_blank" rel="noopener noreferrer">2026 HEC Lausanne Faculty Prize</a>. 
-My work on InterviewApp, an online interview training platform for job seekers led to a <strong>CHF 40,000 startup grant</strong> from the University of Lausanne’s Technology Transfer Office. 
+My work on InterviewApp, an online interview training platform for job seekers led to <strong>InnoSTEP startup grant</strong> from the University of Lausanne’s Technology Transfer Office. 
 I have also worked on conversational AI for social benefits at IIIT Bangalore and on AI risk reporting at Nokia Bell Labs.
 My master's research on follow-up question generation and multimodal interview assessment contributed to <a href="https://lnkd.in/p/gc-pHbRE" target="_blank" rel="noopener noreferrer">Margadarshi</a>, a mock interview platform for people preparing for the Indian Civil Services.</p>
 
