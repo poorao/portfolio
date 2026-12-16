@@ -18,4 +18,4 @@ Participants trained a GPT-2 model to generate follow-up questions and deployed 
 
 R V College of Engineering, Bengaluru, India &bull; 2020 &bull; [Materials & Repo](https://github.com/poorao/procedure-detection-hands-on)
 
-Participants explored how machine learning and computer vision can identify steps in procedural activities.
+Participants explored how machine learning and natural language processing can identify steps in how-to procedures.
